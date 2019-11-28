@@ -1,0 +1,3 @@
+ - c1.large.arm
+ - c2.large.arm
+ - c2.medium.x86
